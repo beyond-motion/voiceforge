@@ -1,0 +1,60 @@
+{
+  "id": "voiceforge",
+  "name": "VoiceForge — AI 语音工作室",
+  "icon": "🎙️",
+  "type": "aapp",
+  "version": "1",
+  "developer": "violin",
+  "description": "Use when the user asks to open or use VoiceForge — AI 语音工作室. AI 语音合成工具，支持单文本 TTS（预处理管道：Markdown清洗+术语替换+智能切分）、音色卡管理、术语发音词典和多角色对话配音。",
+  "activationPrompt": "Open the VoiceForge — AI 语音工作室 aapp.",
+  "runtime": {
+    "type": "embedded"
+  },
+  "chatMenu": [
+    {
+      "label": "🎙️ 语音合成",
+      "children": [
+        {
+          "label": "TTS 文本合成",
+          "action": {
+            "method": "GET",
+            "path": "/tts_ui",
+            "prompt": "打开 TTS 合成页面"
+          }
+        },
+        {
+          "label": "多角色配音",
+          "action": {
+            "method": "GET",
+            "path": "/narrate_ui",
+            "prompt": "打开多角色配音页面"
+          }
+        }
+      ]
+    },
+    {
+      "label": "🎭 音色库",
+      "action": {
+        "method": "GET",
+        "path": "/voices_ui",
+        "prompt": "打开音色库管理页面"
+      }
+    },
+    {
+      "label": "📖 术语词典",
+      "action": {
+        "method": "GET",
+        "path": "/terms_ui",
+        "prompt": "打开术语发音词典页面"
+      }
+    },
+    {
+      "label": "⚙️ 设置",
+      "action": {
+        "method": "GET",
+        "path": "/settings_ui",
+        "prompt": "打开设置页面"
+      }
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/",
+      "type": "ui",
+      "description": "首页仪表盘 — 展示 API Key 状态、音色卡数量和功能入口"
+    },
+    {
+      "method": "GET",
+      "path": "/_menu",
+      "type": "data",
+      "description": "返回底部菜单栏"
+    },
+    {
+      "method": "GET",
+      "path": "/tts_ui",
+      "type": "ui",
+      "description": "TTS 语音合成表单"
+    },
+    {
+      "method": "POST",
+      "path": "/tts",
+      "type": "data",
+      "description": "执行 TTS 合成 - 支持多引擎(Fish Audio/ChatTTS)、文本预处理、分块、段间静音、输出音频文件",
+      "params": {
+        "text": {
+          "type": "string",
+          "required": true
+        },
+        "voice_id": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string"
+        },
+        "emotion": {
+          "type": "string"
+        },
+        "speed": {
+          "type": "string"
+        },
+        "preprocess": {
+          "type": "string",
+          "description": "是否启用预处理管道（Markdown清洗+术语替换+智能切分），默认 true"
+        },
+        "max_chars": {
+          "type": "string",
+          "description": "切分粒度，默认 400 字/段"
+        },
+        "engine": {
+          "type": "string",
+          "description": "TTS 引擎: fish-audio(默认) 或 chattts"
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/from-note",
+      "type": "data",
+      "description": "从 remio note 合成 — 读取 note 正文 + 预处理管道 + voice_id 配音，返回音频路径",
+      "params": {
+        "note_id": {
+          "type": "string",
+          "required": true
+        },
+        "voice_id": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "emotion": {
+          "type": "string"
+        },
+        "engine": {
+          "type": "string",
+          "description": "TTS 引擎: fish-audio(默认) 或 chattts"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/voices_ui",
+      "type": "ui",
+      "description": "音色库管理 — 列表 + 创建表单"
+    },
+    {
+      "method": "GET",
+      "path": "/voices",
+      "type": "data",
+      "description": "列出所有音色卡"
+    },
+    {
+      "method": "POST",
+      "path": "/voices",
+      "type": "data",
+      "description": "创建音色卡",
+      "params": {
+        "name": {
+          "type": "string",
+          "required": true
+        },
+        "reference_id": {
+          "type": "string",
+          "required": true
+        },
+        "description": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/voices/:id",
+      "type": "data",
+      "description": "删除音色卡",
+      "params": {
+        "id": {
+          "type": "string",
+          "required": true
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/voices/:id/preview",
+      "type": "data",
+      "description": "试听音色卡 — 合成一段预览音频",
+      "params": {
+        "id": {
+          "type": "string",
+          "required": true
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/narrate_ui",
+      "type": "ui",
+      "description": "多角色配音表单"
+    },
+    {
+      "method": "POST",
+      "path": "/narrate",
+      "type": "data",
+      "description": "执行多角色配音 — 解析脚本、逐段合成、拼接输出",
+      "params": {
+        "script": {
+          "type": "string",
+          "required": true
+        },
+        "model": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/terms_ui",
+      "type": "ui",
+      "description": "术语发音词典管理 — 添加、查看、删除术语映射"
+    },
+    {
+      "method": "GET",
+      "path": "/terms",
+      "type": "data",
+      "description": "获取术语词典列表"
+    },
+    {
+      "method": "POST",
+      "path": "/terms",
+      "type": "data",
+      "description": "添加术语词条",
+      "params": {
+        "term": {
+          "type": "string",
+          "required": true
+        },
+        "replacement": {
+          "type": "string",
+          "required": true
+        },
+        "category": {
+          "type": "string"
+        },
+        "case_sensitive": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/terms/:id",
+      "type": "data",
+      "description": "删除术语词条",
+      "params": {
+        "id": {
+          "type": "string",
+          "required": true
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/preprocess",
+      "type": "data",
+      "description": "文本预处理预览 — Markdown清洗+术语替换+智能切分，返回清洁文本和统计",
+      "params": {
+        "text": {
+          "type": "string",
+          "required": true
+        },
+        "enable_markdown": {
+          "type": "string"
+        },
+        "enable_terms": {
+          "type": "string"
+        },
+        "enable_split": {
+          "type": "string"
+        },
+        "max_chars": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/settings_ui",
+      "type": "ui",
+      "description": "设置页 - Fish Audio API Key、默认模型、ChatTTS 配置"
+    },
+    {
+      "method": "POST",
+      "path": "/settings",
+      "type": "data",
+      "description": "保存设置 - Fish Audio API Key、默认模型、ChatTTS 配置",
+      "params": {
+        "fish_audio_api_key": {
+          "type": "string"
+        },
+        "default_model": {
+          "type": "string"
+        },
+        "chattts_url": {
+          "type": "string"
+        },
+        "chattts_seed": {
+          "type": "string"
+        },
+        "chattts_temperature": {
+          "type": "string"
+        },
+        "chattts_top_p": {
+          "type": "string"
+        },
+        "chattts_top_k": {
+          "type": "string"
+        }
+      }
+    }
+  ]
+}

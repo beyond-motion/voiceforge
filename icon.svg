@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect width="256" height="256" rx="56" fill="url(#bg1)"/>
+  <!-- Audio waveform bars - symmetric center-out -->
+  <g fill="url(#wave1)" rx="4">
+    <rect x="56" y="108" width="12" height="40" rx="6"/>
+    <rect x="76" y="88" width="12" height="80" rx="6"/>
+    <rect x="96" y="64" width="12" height="128" rx="6"/>
+    <rect x="116" y="48" width="12" height="160" rx="6"/>
+    <rect x="136" y="64" width="12" height="128" rx="6"/>
+    <rect x="156" y="88" width="12" height="80" rx="6"/>
+    <rect x="176" y="108" width="12" height="40" rx="6"/>
+    <rect x="196" y="118" width="12" height="20" rx="6"/>
+  </g>
+</svg>

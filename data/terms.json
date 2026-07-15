@@ -1,0 +1,52 @@
+{
+  "version": "2.0",
+  "updated_at": "2026-07-15",
+  "terms": [
+    {"term": "remio", "replacement": "瑞米奥", "category": "brand", "case_sensitive": false},
+    {"term": "ChatGPT", "replacement": "Chat G P T", "category": "tech", "case_sensitive": false},
+    {"term": "ComfyUI", "replacement": "Comfy U I", "category": "tech", "case_sensitive": false},
+    {"term": "GPT-SoVITS", "replacement": "G P T So V I T S", "category": "tech", "case_sensitive": false},
+    {"term": "Fish Audio", "replacement": "Fish Audio", "category": "brand", "case_sensitive": false},
+    {"term": "VoiceForge", "replacement": "Voice Forge", "category": "brand", "case_sensitive": false},
+    {"term": "SproutForge", "replacement": "Sprout Forge", "category": "brand", "case_sensitive": false},
+    {"term": "aApp", "replacement": "A App", "category": "tech", "case_sensitive": false},
+    {"term": "Obsidian", "replacement": "Obsidian", "category": "brand", "case_sensitive": false},
+    {"term": "Notion", "replacement": "Notion", "category": "brand", "case_sensitive": false},
+    {"term": "RAG", "replacement": "R A G", "category": "tech", "case_sensitive": true},
+    {"term": "TTS", "replacement": "T T S", "category": "tech", "case_sensitive": true},
+
+    {"term": "GPT", "replacement": "G P T", "category": "ai-model", "case_sensitive": true},
+    {"term": "Claude", "replacement": "Claude", "category": "ai-model", "case_sensitive": false},
+    {"term": "Gemini", "replacement": "Gemini", "category": "ai-model", "case_sensitive": false},
+    {"term": "DeepSeek", "replacement": "Deep Seek", "category": "ai-model", "case_sensitive": false},
+    {"term": "OpenAI", "replacement": "Open A I", "category": "ai-model", "case_sensitive": false},
+    {"term": "LLM", "replacement": "L L M", "category": "ai-concept", "case_sensitive": true},
+
+    {"term": "Agent", "replacement": "Agent", "category": "ai-concept", "case_sensitive": false},
+    {"term": "Prompt", "replacement": "Prompt", "category": "ai-concept", "case_sensitive": false},
+    {"term": "Token", "replacement": "Token", "category": "ai-concept", "case_sensitive": false},
+    {"term": "LoRA", "replacement": "LoRA", "category": "ai-concept", "case_sensitive": true},
+    {"term": "MCP", "replacement": "M C P", "category": "tech", "case_sensitive": true},
+
+    {"term": "Midjourney", "replacement": "Midjourney", "category": "image", "case_sensitive": false},
+    {"term": "Stable Diffusion", "replacement": "Stable Diffusion", "category": "image", "case_sensitive": false},
+    {"term": "Sora", "replacement": "Sora", "category": "image", "case_sensitive": true},
+
+    {"term": "API", "replacement": "A P I", "category": "tech", "case_sensitive": true},
+    {"term": "GPU", "replacement": "G P U", "category": "tech", "case_sensitive": true},
+    {"term": "CUDA", "replacement": "C U D A", "category": "tech", "case_sensitive": true},
+    {"term": "SSH", "replacement": "S S H", "category": "tech", "case_sensitive": true},
+    {"term": "JSON", "replacement": "J S O N", "category": "tech", "case_sensitive": true},
+    {"term": "Markdown", "replacement": "Markdown", "category": "tech", "case_sensitive": false},
+
+    {"term": "YouTube", "replacement": "YouTube", "category": "platform", "case_sensitive": false},
+    {"term": "Bilibili", "replacement": "Bilibili", "category": "platform", "case_sensitive": false},
+    {"term": "飞书", "replacement": "飞书", "category": "platform", "case_sensitive": false},
+    {"term": "剪映", "replacement": "剪映", "category": "platform", "case_sensitive": false},
+
+    {"term": "Cloudflare", "replacement": "Cloudflare", "category": "brand", "case_sensitive": false},
+    {"term": "GitHub", "replacement": "GitHub", "category": "brand", "case_sensitive": false},
+    {"term": "n8n", "replacement": "n8n", "category": "brand", "case_sensitive": false},
+    {"term": "ChatTTS", "replacement": "Chat T T S", "category": "tech", "case_sensitive": false}
+  ]
+}
